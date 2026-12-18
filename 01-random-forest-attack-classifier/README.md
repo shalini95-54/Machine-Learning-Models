@@ -221,6 +221,53 @@ Through this project, I explored:
 
 This project is part of my machine learning learning journey.
 
+## How to Use the Saved Model
+
+The trained Random Forest model is saved using Joblib, allowing users to make predictions without training the model again.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/shalini95-54/Machine-Learning-Models.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd Machine-Learning-Models/01-random-forest-attack-classifier
+```
+
+### 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run the Prediction Script
+
+```bash
+python predict.py
+```
+
+The script loads the saved model (`random_forest_attack_model.joblib`), processes sample network traffic features, and predicts the traffic category.
+
+### Example Output
+
+```text
+Predicted Class: benign
+Attack Type: Benign (Normal Traffic)
+Confidence: 87.81 %
+```
+
+*Note: The output above is an example from the development test. Actual predictions and confidence values depend on the input data.*
+
+### Model Files
+
+- `random_forest_attack_model.joblib` – Saved trained model and metadata.
+- `predict.py` – Script for loading the model and making predictions.
+
+
+
 ---
 
 *Note: The reported performance is based on a stratified train-test split of this dataset. Further validation on independent data is needed to assess generalisation to unseen network traffic.*
