@@ -173,15 +173,16 @@ It performs the required feature engineering, predicts the traffic category, and
 - Predicted Class: A2
 - Attack Type: Port Scan
 - Confidence: 61.3%
-
+  
 ## 10. Model Visualization
 
-The project includes visual evaluation using:
+### Confusion Matrix
 
-- Confusion Matrix
-- Class-wise Precision, Recall and F1 Score comparison
+The confusion matrix compares actual traffic labels with predicted labels.
+It helps identify correct classifications and misclassifications for each category.
 
-These visualizations help understand the model's classification performance across different traffic categories.
+![Random Forest Confusion Matrix](results/confusion_matrix.png)
+
 
 ## 11. Project Structure
 
